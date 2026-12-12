@@ -67,7 +67,7 @@ public class Developer {
 
 - 🌐 [Mockio](https://mockio.cloud)
 - 🦎 [Crelabs-front](https://dev.mockio.cloud)
-- 🦎 [Crelabs-admin](https://admin.mockio.cloud/login)
+- 🦎 [Crelabs-admin](https://admin-dev.mockio.cloud/login)
 ---
 
 ## 🛠️ Tech Stack
