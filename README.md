@@ -66,8 +66,8 @@ public class Developer {
 ### 🔗 Project Links
 
 - 🌐 [Mockio](https://mockio.cloud)
-- 🦎 [Crelabs-front/closed](https://dev.mockio.cloud) 
-- 🦎 [Crelabs-admin/closed](https://admin-dev.mockio.cloud/login)
+- 🦎 [Crelabs-front](https://dev.mockio.cloud) [shut down]
+- 🦎 [Crelabs-admin/closed](https://admin-dev.mockio.cloud/login) [shut down]
 - 🏨 [repinn-app](https://dev.repinn.co.kr)
 - 🏨 [repinn-admin](https://dev-partner.repinn.co.kr)
 ---
