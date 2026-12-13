@@ -36,10 +36,10 @@ public class Developer {
 
     public List<SubProject> subProjects() {
         return List.of(
-              new SubProject("Meetudy",null,"2025-04","2025-06"),
-              new SubProject("Mockio","2026-03","2026-05"),
-              new SubProject("Crelabs","2026-08","2026-11"),
-              new SubProject("RepInn","2026-11",null),
+              new SubProject("Meetudy",null,"2025-04","2025-06"), //스터디 모임 프로젝트
+              new SubProject("Mockio","2026-03","2026-05"), //모의 면접 프로젝트
+              new SubProject("Crelabs","2026-08","2026-11"), //파충류 샵 프로젝트
+              new SubProject("RepInn","2026-11","ing), // 파충류 호텔링 프로젝트
         )
   }
 
@@ -66,8 +66,10 @@ public class Developer {
 ### 🔗 Project Links
 
 - 🌐 [Mockio](https://mockio.cloud)
-- 🦎 [Crelabs-front](https://dev.mockio.cloud)
-- 🦎 [Crelabs-admin](https://admin-dev.mockio.cloud/login)
+- 🦎 [Crelabs-front/closed](https://dev.mockio.cloud) 
+- 🦎 [Crelabs-admin/closed](https://admin-dev.mockio.cloud/login)
+- 🏨 [repinn-app](https://dev.repinn.co.kr)
+- 🏨 [repinn-admin](https://dev-partner.repinn.co.kr)
 ---
 
 ## 🛠️ Tech Stack
