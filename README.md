@@ -126,7 +126,7 @@ public class Developer {
 </div>
 
 ---
-
+<!--
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -134,6 +134,7 @@ public class Developer {
 <img src="https://raw.githubusercontent.com/yang-hyunwoo/yang-hyunwoo/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 </div>
+-->
 
 
 <div align="center">
