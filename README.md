@@ -135,16 +135,6 @@ public class Developer {
 
 </div>
 
----
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yang-hyunwoo&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/yang-hyunwoo"
-  width="600"
-  height="300"
-/>
-</a>
-
----
 
 <div align="center">
 
